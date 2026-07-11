@@ -1,0 +1,35 @@
+[
+  {
+    "id": "alert-payment-001",
+    "title": "High Error Rate on payment-service",
+    "service": "payment-service",
+    "severity": "critical",
+    "description": "Error rate exceeded 20% threshold for 5 minutes",
+    "metric": "error_rate",
+    "threshold": "> 5%",
+    "fired_at": "2026-07-11T10:58:00Z",
+    "source": "datadog"
+  },
+  {
+    "id": "alert-gateway-002",
+    "title": "502 Spike on api-gateway",
+    "service": "api-gateway",
+    "severity": "high",
+    "description": "Upstream failures from payment-service causing 502s",
+    "metric": "5xx_rate",
+    "threshold": "> 10%",
+    "fired_at": "2026-07-11T11:02:00Z",
+    "source": "prometheus"
+  },
+  {
+    "id": "alert-low-conf-003",
+    "title": "Intermittent latency spike",
+    "service": "user-service",
+    "severity": "warning",
+    "description": "P99 latency briefly elevated, no clear pattern",
+    "metric": "p99_latency",
+    "threshold": "> 2s",
+    "fired_at": "2026-07-11T11:15:00Z",
+    "source": "datadog"
+  }
+]
